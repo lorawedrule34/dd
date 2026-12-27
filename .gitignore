@@ -1,6 +1,9 @@
 .godot/
 .export/
+build/
 *.tmp
 *.log
+*.keystore
+*.jks
 .DS_Store
 Thumbs.db
